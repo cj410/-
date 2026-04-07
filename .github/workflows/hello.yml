@@ -1,0 +1,11 @@
+name: 测试GitHubActions
+on: [push]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 拉取代码
+        uses: actions/checkout@v4
+      - name: 输出测试信息
+        run: echo "GitHub Actions 配置成功！"
